@@ -1,0 +1,28 @@
+# Componente: Des. Python intermediário
+# Aluno: Gilvanir dos Santos
+# Professor: Rodrigo Vilela
+# Data: 19/08/2026
+
+print("===== Coletor de Cadastro Único =====")
+cpfs_cadastrado = set() #criando conjunto vazio
+
+while True:
+    try:
+        entrada = input("Digite o CPF (apenas números inteiros) ou 'sair': ").strip()
+
+        if entrada.lower() == 'sair':
+            break
+
+# tenta converter a entrada em número para validar se digitaram apenas dígitos
+        cpf = int(entrada)
+
+# se for um Cpf válido, adciona ao set
+        cpfs_cadastrado.add(cpf)
+        print("CPF registrado com sucesso!")
+    except ValueError:
+        print("Erro: Digite apenas números inteiros válidos para o CPF!")
+
+print("\n===== Cadastro registrado (Sem duplicatas =====")
+print(cpfs_cadastrado)
+
+print("==================================================")
