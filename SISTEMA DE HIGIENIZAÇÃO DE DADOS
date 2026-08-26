@@ -1,0 +1,38 @@
+
+# Componente: Des. Python intermediário
+# Aluno: Gilvanir dos Santos
+# Professor: Rodrigo Vilela
+# Data: 19/08/2026
+
+# ===== Live Code: Aula 07 - Excessões e Sets
+# Codificando no PyCharm
+
+print("===== SISTEMA DE HIGIENIZAÇÃO DE DADOS =====")
+
+# 1. Criando uma lista de cadastros que possui elementos duplicados
+lista_suja = ["Ana", "Carlos", "Ana", "Beatriz", "Carlos"]
+
+# Convertendo para Set (conjunto) para eliminar duplicados automáticamente!
+conjunto_limpo = set(lista_suja)
+print(f"Lista original (com duplicados): {conjunto_limpo}")
+print(f"Conjunto final (Sets removem duplicados): {conjunto_limpo}\n")
+
+# 2. Protegendo o código contra erros com Try / Except
+try:
+    # Se o usuário digitar letras ou número zero, o programa não travará!
+    numero = int(input("Digite um número inteiro divisor de 100: "))
+    resultado = 100 / numero
+    print(f"Sucesso! O resultado da divisão de 100 por {numero} é {resultado:.2f}")
+
+except ZeroDivisionError:
+    print("Erro: Não é possível dividir por zero!")
+
+except ValueError:
+    print("Erro: Por favor, digite apenas números inteiros válidos!")
+
+except Exception as erro_inesperado:
+    print(f"Ocorreu um erro desconhecido: {erro_inesperado}")
+
+finally:
+    print("\nExecução da análise segura finalizada com sucesso!")
+    print("=====================================================")
